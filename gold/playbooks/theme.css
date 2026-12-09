@@ -1,0 +1,198 @@
+/* Light surfaces for the existing seven playbooks. Loaded after their original
+   styles; no dark-theme rules, artwork filters, content, or layout changes. */
+html[data-theme="light"] :is(.playbook-page, .prospecting-page) {
+  color-scheme: light;
+  --muted: #4b6080;
+  --ink: #102347;
+  --prospect-blue: #2258dc;
+  --prospect-border: #cddbf0;
+  --pb-surface: #fff;
+  --pb-soft: #f2f6ff;
+  --pb-text: #102347;
+  --pb-muted: #4b6080;
+  --pb-line: #cddbf0;
+  --pb-gold: #936000;
+  --pb-teal: #007b91;
+  --pb-blue: #2258dc;
+  --pb-shadow: 0 22px 70px #253e7814;
+}
+
+/* Inline page accents remain unchanged in dark mode. Their light counterparts
+   keep each destination recognizable and readable on white. */
+html[data-theme="light"] .playbook-page { --accent: #936000 !important; }
+html[data-theme="light"] .playbook-page[style*="#4ce2c9"] { --accent: #007b91 !important; }
+html[data-theme="light"] .playbook-page[style*="#ff9d82"] { --accent: #a23f29 !important; }
+html[data-theme="light"] .playbook-page[style*="#c3a1ff"] { --accent: #7048c6 !important; }
+html[data-theme="light"] .playbook-page[style*="#ff98c4"] { --accent: #ae326a !important; }
+html[data-theme="light"] .playbook-page[style*="#67d5ff"] { --accent: #2258dc !important; }
+html[data-theme="light"] .prospecting-page { --accent: #2258dc; }
+
+html[data-theme="light"] :is(.playbook-main, .prospecting-main) {
+  color: var(--pb-text);
+  --card-accent: var(--accent);
+}
+html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 1) { --card-accent: #007b91; }
+html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 2) { --card-accent: #2258dc; }
+html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 3) { --card-accent: #936000; }
+html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 4) { --card-accent: #7048c6; }
+html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 5) { --card-accent: #ae326a; }
+html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 6) { --card-accent: #247847; }
+
+/* Hero composition and imagery stay intact, framed by the reference hero wash. */
+html[data-theme="light"] :is(.pb-hero, .compact-hero, .prospect-hero, .ch-hero, .b2b-hero) {
+  color: var(--pb-text);
+  background: linear-gradient(125deg, #f8fcff 5%, #e5f6ff 55%, #eee9ff 100%);
+  border-color: var(--pb-line);
+  box-shadow: var(--pb-shadow);
+}
+html[data-theme="light"] .pb-hero::after { background-image: radial-gradient(#2258dc40 .7px, transparent .7px); }
+html[data-theme="light"] .prospect-hero::before { border-color: #2258dc26; box-shadow: 0 0 0 50px #2258dc06, 0 0 0 100px #2258dc03; }
+html[data-theme="light"] :is(.compact-copy > p, .pb-hero-copy > p, .prospect-hero-copy > p, .ch-hero-heading p, .hero-proof, .compact-art figcaption, .prospect-art figcaption, .b2b-art-note, .ch-hero-footer) { color: var(--pb-muted); }
+html[data-theme="light"] :is(.prospect-hero-copy h1 em, .section-intro h2 em) { color: var(--pb-blue); }
+html[data-theme="light"] .ch-hero h1 em { color: var(--pb-gold); }
+html[data-theme="light"] .b2b-hero h1 em { color: var(--pb-teal); }
+html[data-theme="light"] :is(.art-open, .compact-art-link, .ch-hero-art) { border-color: #9bb4d6; box-shadow: 0 16px 38px #253e7824; }
+html[data-theme="light"] :is(.art-open:hover, .compact-art-link:hover) { border-color: var(--pb-blue); }
+html[data-theme="light"] :is(.compact-expand, .art-expand) { color: var(--pb-blue); background: var(--pb-soft); }
+html[data-theme="light"] .pb-hero-tags span { background: #ffffffb8; border-color: var(--pb-line); color: var(--pb-muted); }
+
+/* White cards with the same six-color rhythm as the original artwork. */
+html[data-theme="light"] :is(.playbook-main, .prospecting-main) :is(
+  .pb-card, .pb-highlight, .pb-resource, .pb-banner, .pb-personalize,
+  .pb-script-library, .pb-itinerary, .pb-tool, .pb-calculator, .pb-next,
+  .pb-partner-map > article, .pb-wheel-strip > div, .pb-dreams > div,
+  .b2b-week > article, .b2b-source-links, .ch-graphic-card, .ch-field-note,
+  .search-workspace, .query-card, .personalize-panel, .message-card,
+  .community-panel, .daily-plan, .resource-grid > a
+) {
+  background: var(--pb-surface);
+  border-color: var(--pb-line);
+  border-top-color: color-mix(in srgb, var(--card-accent) 65%, var(--pb-line));
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--card-accent) 12%, white), 0 8px 24px #253e780a;
+}
+html[data-theme="light"] :is(.playbook-main, .prospecting-main) :is(.pb-highlight, .pb-next, .pb-banner, .ch-field-note) {
+  background: linear-gradient(135deg, #edf7ff, #f4efff);
+}
+html[data-theme="light"] .playbook-main .pb-card .card-icon {
+  color: var(--card-accent);
+  border-color: color-mix(in srgb, var(--card-accent) 28%, white);
+  background: color-mix(in srgb, var(--card-accent) 7%, white);
+}
+html[data-theme="light"] .b2b-page #foundation .card-icon { color: var(--card-accent); }
+html[data-theme="light"] .b2b-page #foundation .pb-card { border-top-color: var(--card-accent); }
+@media (hover: hover) and (pointer: fine) {
+  html[data-theme="light"] :is(.playbook-main, .prospecting-main) :is(
+    .pb-card, .pb-highlight, .pb-resource, .pb-banner, .pb-personalize,
+    .pb-script-library, .pb-itinerary, .pb-tool, .pb-calculator, .pb-next,
+    .pb-partner-map > article, .pb-wheel-strip > div, .pb-dreams > div,
+    .b2b-week > article, .b2b-source-links, .ch-graphic-card, .ch-field-note,
+    .search-workspace, .query-card, .personalize-panel, .message-card,
+    .community-panel, .daily-plan, .resource-grid > a
+  ):hover:not(:has(:is(.pb-card, .pb-highlight, .pb-itinerary, .query-card):hover)) {
+    border-color: color-mix(in srgb, var(--card-accent) 65%, var(--pb-line));
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--card-accent) 8%, transparent), 0 12px 30px #253e7814;
+  }
+}
+html[data-theme="light"] :is(.playbook-main, .prospecting-main) :is(.pb-card, .pb-highlight, .pb-resource, .pb-banner, .pb-personalize, .pb-script-library, .pb-itinerary, .pb-tool, .pb-calculator, .pb-next, .pb-partner-map > article, .b2b-week > article, .b2b-source-links, .ch-graphic-card, .ch-field-note, .query-card, .personalize-panel, .message-card, .daily-plan, .resource-grid > a):focus-within {
+  border-color: var(--card-accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--card-accent) 12%, transparent);
+}
+
+/* Shared playbook navigation, script tabs, and worksheets. */
+html[data-theme="light"] :is(.playbook-page, .prospecting-page) .breadcrumb :is(a, span, b) { color: var(--pb-muted); }
+html[data-theme="light"] .playbook-index { background: #eef3fdf2; border-color: var(--pb-line); }
+html[data-theme="light"] :is(.pb-index, .pb-bottom, .pb-checklist label, .pb-script-tip, .pb-dreams, .pb-dreams div, .pb-wheel-strip) { border-color: var(--pb-line); }
+html[data-theme="light"] .pb-wheel-strip { background: var(--pb-line); }
+html[data-theme="light"] :is(.pb-index a, .playbook-index a, .pb-bottom, .pb-card ul, .pb-bullets, .pb-checklist small, .pb-progress, .pb-script-tip, .pb-dreams span) { color: var(--pb-muted); }
+html[data-theme="light"] :is(.pb-index a:hover, .playbook-index a:hover) { background: var(--pb-surface); color: var(--pb-blue); }
+html[data-theme="light"] .playbook-index a b { color: var(--pb-blue); }
+html[data-theme="light"] :is(.pb-checklist strong, .pb-field, .pb-quote, .pb-conversation-output p, .pb-calculator-output strong, .pb-calculator-output .calc-line) { color: var(--pb-text); }
+html[data-theme="light"] .pb-checklist input:checked + span strong { color: var(--accent); }
+/* navy-theme.css marks native field colors important, so these targeted light
+   counterparts must match that priority. */
+html[data-theme="light"] :is(.pb-field input, .pb-field select, .pb-dialog textarea) { background: var(--pb-surface) !important; color: var(--pb-text) !important; border-color: #9bb4d6 !important; }
+html[data-theme="light"] .pb-field input::placeholder { color: var(--pb-muted); }
+html[data-theme="light"] .pb-note { color: var(--pb-muted) !important; }
+html[data-theme="light"] .pb-script-text { color: var(--pb-text) !important; }
+html[data-theme="light"] .playbook-main .pb-script-tabs { background: var(--pb-soft); border-color: var(--pb-line); }
+html[data-theme="light"] .pb-script-tabs button { color: var(--pb-muted); }
+html[data-theme="light"] .pb-script-tabs button[aria-selected="true"] { background: var(--pb-surface); color: var(--accent); border-color: var(--accent); }
+html[data-theme="light"] :is(.pb-copy, .pb-choices button, .pb-close-nav) { background: var(--pb-soft); color: var(--pb-text); border-color: var(--pb-line); }
+html[data-theme="light"] .pb-copy:hover { background: #e2ecff; }
+html[data-theme="light"] .pb-choices button[aria-pressed="true"] { background: var(--accent); color: white; border-color: var(--accent); }
+html[data-theme="light"] .pb-steps li::before { background: var(--pb-soft); color: var(--accent); border-color: var(--pb-line); }
+html[data-theme="light"] .pb-cloud-flow span { background: var(--pb-soft); border-color: var(--pb-line); color: var(--pb-text); }
+html[data-theme="light"] .pb-calculator-fields { background: var(--pb-soft); }
+html[data-theme="light"] .pb-calculator-output { background: linear-gradient(135deg, #edf7ff, #f4efff); }
+html[data-theme="light"] .pb-calculator-output .calc-line { border-color: var(--pb-line); }
+html[data-theme="light"] .pb-progress progress::-webkit-progress-bar { background: #d8e4f4; }
+html[data-theme="light"] .pb-progress progress::-moz-progress-bar { background: var(--accent); }
+html[data-theme="light"] .playbook-main .btn-accent { background: var(--accent); color: #fff; border-color: var(--accent); box-shadow: 0 6px 18px #253e7814; }
+html[data-theme="light"] .playbook-main .btn-secondary { background: var(--pb-surface); color: var(--pb-text); border-color: #9bb4d6; }
+html[data-theme="light"] .playbook-main .btn:hover { filter: none; box-shadow: 0 6px 20px #253e7824; }
+
+/* Chambers and B2B captions and the gallery viewer chrome. Artwork remains
+   full-color on its original dark stage inside the light gallery frame. */
+html[data-theme="light"] :is(.ch-graphic-caption h3, .b2b-week h3, .ch-field-note p) { color: var(--pb-text); }
+html[data-theme="light"] :is(.ch-graphic-caption p, .ch-graphic-caption small, .ch-leadership-grid ul, .b2b-week p) { color: var(--pb-muted); }
+html[data-theme="light"] :is(.ch-field-note > span, .ch-field-note a) { color: var(--pb-teal); }
+html[data-theme="light"] .ch-field-note { border-left-color: var(--pb-teal); }
+/* The reference teal is 4.95:1 on white; deepen small type on the tinted hero
+   wash so that its palest lavender area also clears 4.5:1. */
+html[data-theme="light"] .b2b-page .compact-copy :is(.eyebrow, .text-btn),
+html[data-theme="light"] :is(.ch-field-note > span, .ch-field-note a) { color: #006b7e; }
+html[data-theme="light"] .playbook-main .pb-highlight > .eyebrow { color: color-mix(in srgb, var(--card-accent) 88%, #102347); }
+html[data-theme="light"] .ch-graphic-preview { border-color: var(--pb-line); }
+html[data-theme="light"] :is(.ch-lightbox-toolbar, .ch-lightbox-bottom) { background: var(--pb-soft); border-color: var(--pb-line); }
+html[data-theme="light"] .ch-lightbox-bottom span { color: var(--pb-muted); }
+html[data-theme="light"] :is(.ch-lightbox button, .ch-lightbox-actions a) { background: white; color: var(--pb-text); border-color: #9bb4d6; }
+html[data-theme="light"] :is(.ch-lightbox button:hover, .ch-lightbox-actions a:hover) { background: #e2ecff; }
+html[data-theme="light"] .ch-lightbox :focus-visible { outline-color: var(--pb-blue); }
+
+/* LinkedIn's distinct search, personalization, and conversation tools. */
+html[data-theme="light"] .prospecting-page .prospect-nav { background: #e8f0ff; color: var(--pb-blue); border-color: #b3c8ef; }
+html[data-theme="light"] :is(.audience-choices, .search-context, .daily-checks) { background: var(--pb-soft); }
+html[data-theme="light"] :is(.audience-choices button, .search-context, .boolean-guide, .profile-strip, .message-card-foot, .business-starters, .group-searches, .daily-checks, .daily-checks label) { border-color: var(--pb-line); }
+html[data-theme="light"] .audience-choices button { color: var(--pb-text); }
+html[data-theme="light"] .audience-choices button[aria-pressed="true"] { background: #e2ecff; border-bottom-color: var(--pb-blue); }
+html[data-theme="light"] .audience-choices button:hover { background-color: #e8f0ff; }
+html[data-theme="light"] :is(.audience-choices button > span, .audience-choices small, .prospect-field > span, .query-card > span, .prospecting-main .fine-print, .filter-steps li span, .profile-strip li, .step-moment, .message-card-foot, .session-progress, .daily-plan-copy .session-note, .section-intro > p) { color: var(--pb-muted); }
+html[data-theme="light"] :is(.audience-choices button[aria-pressed="true"] > span, .query-card code, .source-link, .boolean-example code, .draft-badge, .opportunity-overview, .group-searches .control-label) { color: var(--pb-blue); }
+html[data-theme="light"] :is(.control-label, .prospect-field, .filter-steps li b, .boolean-guide summary, .daily-checks b) { color: var(--pb-text); }
+html[data-theme="light"] .prospecting-main .copy-text { color: var(--pb-text); }
+html[data-theme="light"] :is(.prospect-field input, .copy-fallback textarea) { background: white !important; color: var(--pb-text) !important; border-color: #9bb4d6 !important; }
+html[data-theme="light"] .prospect-field input::placeholder { color: var(--pb-muted); }
+html[data-theme="light"] :is(.role-chips button, .message-audiences button, .group-searches a, .copy-button) { background: white; color: var(--pb-muted); border-color: #9bb4d6; }
+html[data-theme="light"] .role-chips button[aria-pressed="true"] { background: var(--pb-blue); color: white; border-color: var(--pb-blue); box-shadow: 0 3px 12px #2258dc20; }
+html[data-theme="light"] .message-audiences button[aria-pressed="true"] { background: #fff1d4; color: #774d00; border-color: var(--pb-gold); }
+html[data-theme="light"] :is(.copy-button:hover, .group-searches a:hover) { background: #e8f0ff; border-color: var(--pb-blue); color: var(--pb-text); }
+html[data-theme="light"] .btn-cyan { background: var(--pb-blue); color: white; border-color: var(--pb-blue); }
+html[data-theme="light"] :is(.context-orb, .step-circle) { background: #e5f6ff; color: var(--pb-teal); border-color: #8dbdc9; box-shadow: 0 0 22px #007b9112; }
+html[data-theme="light"] :is(.filter-steps li::before, .group-playbook li > span) { background: white; color: var(--pb-blue); border-color: #9bb4d6; }
+html[data-theme="light"] .context-tip { background: #fff5df; color: #775100; border-color: var(--pb-gold); }
+html[data-theme="light"] .step-caption::before { background: linear-gradient(#8dbdc9, #cddbf0); }
+html[data-theme="light"] .prospecting-main .message-card-top { background: var(--pb-soft); border-color: var(--pb-line); }
+html[data-theme="light"] .message-card-top > span { color: var(--pb-muted); }
+html[data-theme="light"] .prospecting-main .message-card-gold .message-card-top { background: #fff5df; border-color: #e5cf9f; }
+html[data-theme="light"] .message-card-gold .message-card-top > span { color: var(--pb-gold); }
+html[data-theme="light"] .opportunity-overview { border-color: var(--pb-line); }
+html[data-theme="light"] .community-orbits { border-color: #82b1d1; }
+html[data-theme="light"] .community-orbits::before { border-color: #82b1d177; }
+html[data-theme="light"] .community-orbits::after { border-color: #93600066; }
+html[data-theme="light"] .community-dot { background: #e5f6ff; color: var(--pb-teal); border-color: #8dbdc9; }
+html[data-theme="light"] .community-dot.dot-two { background: #fff5df; color: var(--pb-gold); border-color: #c5a668; }
+html[data-theme="light"] .daily-plan h2 em { color: var(--pb-gold); }
+html[data-theme="light"] .daily-checks input { accent-color: var(--pb-teal); }
+html[data-theme="light"] .daily-checks input:checked + span b { color: var(--pb-teal); }
+html[data-theme="light"] :is(.daily-checks em, .daily-checks > a, .resource-grid h3 b, .resource-footer a) { color: var(--pb-gold); }
+
+/* Pop-ups keep light controls and titles around the untouched visual assets. */
+html[data-theme="light"] :is(.pb-dialog, .ch-lightbox, #visual-roadmap-dialog, .prospecting-page dialog) {
+  background: var(--pb-surface);
+  color: var(--pb-text);
+  border-color: #9bb4d6;
+  box-shadow: 0 28px 90px #10234738;
+}
+html[data-theme="light"] :is(.visual-roadmap-toolbar, .roadmap-toolbar) { background: #ffffffed; color: var(--pb-text); border-bottom: 1px solid var(--pb-line); }
+html[data-theme="light"] :is(.pb-dialog, .ch-lightbox, #visual-roadmap-dialog, .prospecting-page dialog)::backdrop { background: #10234773; }
+html[data-theme="light"] :is(.pb-toast, #prospect-toast) { background: var(--pb-text); color: white; box-shadow: 0 10px 35px #10234726; }

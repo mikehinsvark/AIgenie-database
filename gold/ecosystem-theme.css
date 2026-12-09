@@ -1,0 +1,96 @@
+/* Light appearance for the existing DREAMS ecosystem footer.
+   Palette matches dreamsfaststart.com/Top10/appearance.css. Artwork is untouched. */
+html[data-theme="light"] .ecosystem-footer {
+  --eco-light-text: #102347;
+  --eco-light-muted: #4b6080;
+  --eco-light-line: #cddbf0;
+  --eco-light-teal: #007b91;
+  --eco-light-gold: #936000;
+  background: radial-gradient(ellipse at 5% 8%, #36cee413, transparent 39%),
+    radial-gradient(ellipse at 94% 22%, #9b83ff12, transparent 38%),
+    linear-gradient(135deg, #f8fcff, #eef3fd 60%, #f2f6ff);
+  border-top-color: var(--eco-light-line);
+  color: var(--eco-light-text);
+}
+html[data-theme="light"] .ecosystem-footer::before {
+  background-image: linear-gradient(#2258dc08 1px, transparent 1px),
+    linear-gradient(90deg, #2258dc08 1px, transparent 1px);
+}
+html[data-theme="light"] .eco-horizon {
+  background: linear-gradient(90deg, transparent, #007b91, #2258dc, #936000, transparent);
+  box-shadow: 0 0 26px 3px #20cdda20;
+}
+html[data-theme="light"] :is(.eco-kicker, .eco-label, .eco-link-column h3,
+  .eco-products > span, .eco-bottom .eco-signoff) {
+  color: var(--eco-light-teal);
+}
+html[data-theme="light"] .eco-kicker > span {
+  background: var(--eco-light-teal);
+  box-shadow: 0 0 12px #20cdda35;
+}
+html[data-theme="light"] .eco-intro h2 em { color: var(--eco-light-gold); }
+html[data-theme="light"] .eco-intro blockquote { color: var(--eco-light-teal); }
+html[data-theme="light"] :is(.eco-intro blockquote > span, .eco-card-kicker,
+  .eco-destination small, .eco-contact > p:not(.eco-label), .eco-person,
+  .eco-products, .eco-bottom, .eco-workspace, .eco-note) {
+  color: var(--eco-light-muted);
+}
+html[data-theme="light"] .eco-brands img {
+  filter: drop-shadow(0 3px 15px #253e7814);
+}
+html[data-theme="light"] .eco-destination {
+  --eco-accent: #936000;
+  background: linear-gradient(140deg, #ffffff, #f2f6ff);
+  border-color: var(--eco-light-line);
+  border-top-color: var(--eco-accent);
+  color: var(--eco-light-text);
+  box-shadow: 0 7px 24px #10234708, inset 0 1px #fff;
+}
+html[data-theme="light"] .eco-lifestyle { --eco-accent: #00758a; }
+html[data-theme="light"] .eco-renewals { --eco-accent: #1756cd; }
+html[data-theme="light"] .eco-money { --eco-accent: #007b91; }
+html[data-theme="light"] .eco-vantage { --eco-accent: #733abd; }
+html[data-theme="light"] .eco-destination::after {
+  box-shadow: 0 0 12px color-mix(in srgb, var(--eco-accent) 22%, transparent);
+}
+html[data-theme="light"] .eco-destination:hover {
+  color: var(--eco-light-text);
+  border-color: var(--eco-accent);
+  box-shadow: 0 12px 32px #253e7814;
+}
+html[data-theme="light"] :is(.eco-destination strong, .eco-person strong,
+  .eco-link-column, .eco-bottom a) { color: var(--eco-light-text); }
+html[data-theme="light"] .eco-icon { filter: none; }
+html[data-theme="light"] .eco-contact-button {
+  color: #ffffff;
+  background: linear-gradient(110deg, #00798c, #007b91);
+  border-color: #00798c;
+  box-shadow: 0 4px 12px #20cdda20;
+}
+html[data-theme="light"] .eco-contact-button:hover {
+  color: #ffffff;
+  background: #00758a;
+  border-color: #00758a;
+}
+html[data-theme="light"] :is(.eco-person .eco-save-contact,
+  .eco-link-column a > span, .eco-workspace button, .eco-workspace > a) {
+  color: var(--eco-light-teal);
+}
+html[data-theme="light"] .eco-link-column a > span { opacity: 1; }
+html[data-theme="light"] :is(.eco-person a:hover, .eco-link-column a:hover,
+  .eco-products a:hover, .eco-products a[aria-current="page"],
+  .eco-workspace button:hover, .eco-workspace > a:hover) {
+  color: var(--eco-light-gold);
+}
+html[data-theme="light"] :is(.eco-products, .eco-contact) {
+  border-color: var(--eco-light-line);
+}
+html[data-theme="light"] .eco-bottom a span {
+  background: #ffffff;
+  border-color: var(--eco-light-line);
+  color: var(--eco-light-teal);
+}
+html[data-theme="light"] .ecosystem-footer :is(a, button):focus-visible {
+  outline: 3px solid var(--eco-light-teal);
+  outline-offset: 5px;
+}
