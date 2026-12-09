@@ -15,28 +15,30 @@ html[data-theme="light"] :is(.playbook-page, .prospecting-page) {
   --pb-teal: #007b91;
   --pb-blue: #2258dc;
   --pb-shadow: 0 22px 70px #253e7814;
+  --pb-tint: #f4be47;
 }
 
 /* Inline page accents remain unchanged in dark mode. Their light counterparts
    keep each destination recognizable and readable on white. */
 html[data-theme="light"] .playbook-page { --accent: #936000 !important; }
-html[data-theme="light"] .playbook-page[style*="#4ce2c9"] { --accent: #007b91 !important; }
-html[data-theme="light"] .playbook-page[style*="#ff9d82"] { --accent: #a23f29 !important; }
-html[data-theme="light"] .playbook-page[style*="#c3a1ff"] { --accent: #7048c6 !important; }
-html[data-theme="light"] .playbook-page[style*="#ff98c4"] { --accent: #ae326a !important; }
-html[data-theme="light"] .playbook-page[style*="#67d5ff"] { --accent: #2258dc !important; }
-html[data-theme="light"] .prospecting-page { --accent: #2258dc; }
+html[data-theme="light"] .playbook-page[style*="#4ce2c9"] { --accent: #007b91 !important; --pb-tint: #2dcfbd; }
+html[data-theme="light"] .playbook-page[style*="#ff9d82"] { --accent: #a23f29 !important; --pb-tint: #f6a084; }
+html[data-theme="light"] .playbook-page[style*="#c3a1ff"] { --accent: #7048c6 !important; --pb-tint: #ae8bff; }
+html[data-theme="light"] .playbook-page[style*="#ff98c4"] { --accent: #ae326a !important; --pb-tint: #ee8eb3; }
+html[data-theme="light"] .playbook-page[style*="#67d5ff"] { --accent: #2258dc !important; --pb-tint: #659dff; }
+html[data-theme="light"] .prospecting-page { --accent: #2258dc; --pb-tint: #659dff; }
 
 html[data-theme="light"] :is(.playbook-main, .prospecting-main) {
   color: var(--pb-text);
   --card-accent: var(--accent);
+  --card-tint: var(--pb-tint);
 }
-html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 1) { --card-accent: #007b91; }
-html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 2) { --card-accent: #2258dc; }
-html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 3) { --card-accent: #936000; }
-html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 4) { --card-accent: #7048c6; }
-html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 5) { --card-accent: #ae326a; }
-html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 6) { --card-accent: #247847; }
+html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 1) { --card-accent: #007b91; --card-tint: #2dcfbd; }
+html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 2) { --card-accent: #2258dc; --card-tint: #659dff; }
+html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 3) { --card-accent: #936000; --card-tint: #f4be47; }
+html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 4) { --card-accent: #7048c6; --card-tint: #ae8bff; }
+html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 5) { --card-accent: #ae326a; --card-tint: #ee8eb3; }
+html[data-theme="light"] :is(.pb-grid, .pb-split, .pb-toolkit, .pb-partner-map, .pb-wheel-strip, .pb-dreams, .b2b-week, .ch-gallery, .ch-leadership-grid, .resource-grid, .starter-grid, .message-timeline) > :nth-child(6n + 6) { --card-accent: #247847; --card-tint: #69c788; }
 
 /* Hero composition and imagery stay intact, framed by the reference hero wash. */
 html[data-theme="light"] :is(.pb-hero, .compact-hero, .prospect-hero, .ch-hero, .b2b-hero) {
@@ -56,7 +58,9 @@ html[data-theme="light"] :is(.art-open:hover, .compact-art-link:hover) { border-
 html[data-theme="light"] :is(.compact-expand, .art-expand) { color: var(--pb-blue); background: var(--pb-soft); }
 html[data-theme="light"] .pb-hero-tags span { background: #ffffffb8; border-color: var(--pb-line); color: var(--pb-muted); }
 
-/* White cards with the same six-color rhythm as the original artwork. */
+/* Clearly visible pastel fills echo the reference cards. Decorative tint and
+   readable accent ink are separate tokens, so color never washes out labels.
+   Backgrounds leave pseudo-elements available for the shared pointer glow. */
 html[data-theme="light"] :is(.playbook-main, .prospecting-main) :is(
   .pb-card, .pb-highlight, .pb-resource, .pb-banner, .pb-personalize,
   .pb-script-library, .pb-itinerary, .pb-tool, .pb-calculator, .pb-next,
@@ -65,20 +69,26 @@ html[data-theme="light"] :is(.playbook-main, .prospecting-main) :is(
   .search-workspace, .query-card, .personalize-panel, .message-card,
   .community-panel, .daily-plan, .resource-grid > a
 ) {
-  background: var(--pb-surface);
-  border-color: var(--pb-line);
-  border-top-color: color-mix(in srgb, var(--card-accent) 65%, var(--pb-line));
-  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--card-accent) 12%, white), 0 8px 24px #253e780a;
+  --card-ink: color-mix(in srgb, var(--card-accent) 80%, #102347);
+  background: linear-gradient(135deg,
+    color-mix(in srgb, var(--card-tint) 11%, white),
+    color-mix(in srgb, var(--card-tint) 26%, white));
+  border-color: color-mix(in srgb, var(--card-tint) 55%, #cddbf0);
+  border-top-color: color-mix(in srgb, var(--card-tint) 75%, var(--card-accent));
+  box-shadow: inset 0 2px 0 color-mix(in srgb, var(--card-tint) 72%, white),
+    0 8px 24px color-mix(in srgb, var(--card-accent) 10%, transparent);
 }
 html[data-theme="light"] :is(.playbook-main, .prospecting-main) :is(.pb-highlight, .pb-next, .pb-banner, .ch-field-note) {
-  background: linear-gradient(135deg, #edf7ff, #f4efff);
+  background: linear-gradient(120deg,
+    color-mix(in srgb, var(--card-tint) 26%, white),
+    color-mix(in srgb, var(--card-tint) 12%, white) 72%, #f2f6ff);
 }
 html[data-theme="light"] .playbook-main .pb-card .card-icon {
-  color: var(--card-accent);
-  border-color: color-mix(in srgb, var(--card-accent) 28%, white);
-  background: color-mix(in srgb, var(--card-accent) 7%, white);
+  color: var(--card-ink);
+  border-color: color-mix(in srgb, var(--card-tint) 72%, white);
+  background: color-mix(in srgb, var(--card-tint) 34%, white);
 }
-html[data-theme="light"] .b2b-page #foundation .card-icon { color: var(--card-accent); }
+html[data-theme="light"] .b2b-page #foundation .card-icon { color: var(--card-ink); }
 html[data-theme="light"] .b2b-page #foundation .pb-card { border-top-color: var(--card-accent); }
 @media (hover: hover) and (pointer: fine) {
   html[data-theme="light"] :is(.playbook-main, .prospecting-main) :is(
@@ -89,10 +99,24 @@ html[data-theme="light"] .b2b-page #foundation .pb-card { border-top-color: var(
     .search-workspace, .query-card, .personalize-panel, .message-card,
     .community-panel, .daily-plan, .resource-grid > a
   ):hover:not(:has(:is(.pb-card, .pb-highlight, .pb-itinerary, .query-card):hover)) {
-    border-color: color-mix(in srgb, var(--card-accent) 65%, var(--pb-line));
-    box-shadow: 0 0 0 1px color-mix(in srgb, var(--card-accent) 8%, transparent), 0 12px 30px #253e7814;
+    border-color: color-mix(in srgb, var(--card-accent) 65%, var(--card-tint));
+    box-shadow: inset 0 2px 0 var(--card-tint),
+      0 0 0 1px color-mix(in srgb, var(--card-accent) 12%, transparent),
+      0 12px 30px color-mix(in srgb, var(--card-accent) 15%, transparent);
   }
 }
+
+html[data-theme="light"] .playbook-main :is(.pb-card, .pb-highlight, .pb-resource) > .eyebrow,
+html[data-theme="light"] .playbook-main .pb-card > .number,
+html[data-theme="light"] .playbook-main .pb-resource > :is(span, b),
+html[data-theme="light"] .playbook-main .pb-tool > span,
+html[data-theme="light"] .playbook-main .pb-partner-map article > b,
+html[data-theme="light"] .playbook-main .b2b-week article > span,
+html[data-theme="light"] .playbook-main .pb-wheel-strip > div > b,
+html[data-theme="light"] .playbook-main .pb-dreams > div > strong,
+html[data-theme="light"] .prospecting-main .resource-grid > a > span { color: var(--card-ink); }
+html[data-theme="light"] .playbook-main :is(.pb-card, .pb-highlight, .pb-resource, .pb-banner, .pb-personalize, .pb-script-library, .pb-itinerary, .pb-tool, .pb-next) .text-btn,
+html[data-theme="light"] .playbook-main .pb-script-top span { color: var(--card-ink); }
 html[data-theme="light"] :is(.playbook-main, .prospecting-main) :is(.pb-card, .pb-highlight, .pb-resource, .pb-banner, .pb-personalize, .pb-script-library, .pb-itinerary, .pb-tool, .pb-calculator, .pb-next, .pb-partner-map > article, .b2b-week > article, .b2b-source-links, .ch-graphic-card, .ch-field-note, .query-card, .personalize-panel, .message-card, .daily-plan, .resource-grid > a):focus-within {
   border-color: var(--card-accent);
   box-shadow: 0 0 0 2px color-mix(in srgb, var(--card-accent) 12%, transparent);
@@ -107,23 +131,32 @@ html[data-theme="light"] :is(.pb-index a, .playbook-index a, .pb-bottom, .pb-car
 html[data-theme="light"] :is(.pb-index a:hover, .playbook-index a:hover) { background: var(--pb-surface); color: var(--pb-blue); }
 html[data-theme="light"] .playbook-index a b { color: var(--pb-blue); }
 html[data-theme="light"] :is(.pb-checklist strong, .pb-field, .pb-quote, .pb-conversation-output p, .pb-calculator-output strong, .pb-calculator-output .calc-line) { color: var(--pb-text); }
-html[data-theme="light"] .pb-checklist input:checked + span strong { color: var(--accent); }
+html[data-theme="light"] .pb-checklist input:checked + span strong { color: color-mix(in srgb, var(--accent) 80%, #102347); }
 /* navy-theme.css marks native field colors important, so these targeted light
    counterparts must match that priority. */
 html[data-theme="light"] :is(.pb-field input, .pb-field select, .pb-dialog textarea) { background: var(--pb-surface) !important; color: var(--pb-text) !important; border-color: #9bb4d6 !important; }
 html[data-theme="light"] .pb-field input::placeholder { color: var(--pb-muted); }
 html[data-theme="light"] .pb-note { color: var(--pb-muted) !important; }
 html[data-theme="light"] .pb-script-text { color: var(--pb-text) !important; }
-html[data-theme="light"] .playbook-main .pb-script-tabs { background: var(--pb-soft); border-color: var(--pb-line); }
+html[data-theme="light"] .playbook-main .pb-script-tabs {
+  background: color-mix(in srgb, var(--card-tint) 29%, white);
+  border-color: color-mix(in srgb, var(--card-tint) 55%, #cddbf0);
+}
 html[data-theme="light"] .pb-script-tabs button { color: var(--pb-muted); }
-html[data-theme="light"] .pb-script-tabs button[aria-selected="true"] { background: var(--pb-surface); color: var(--accent); border-color: var(--accent); }
-html[data-theme="light"] :is(.pb-copy, .pb-choices button, .pb-close-nav) { background: var(--pb-soft); color: var(--pb-text); border-color: var(--pb-line); }
+html[data-theme="light"] .pb-script-tabs button[aria-selected="true"] {
+  background: linear-gradient(120deg, #ffffffeb, color-mix(in srgb, var(--card-tint) 12%, white));
+  color: var(--card-ink);
+  border-color: var(--card-accent);
+  box-shadow: inset 0 -2px 0 var(--card-accent), 0 3px 10px #1023470c;
+}
+html[data-theme="light"] :is(.pb-copy, .pb-choices button) { background: color-mix(in srgb, var(--card-tint) 16%, white); color: var(--pb-text); border-color: color-mix(in srgb, var(--card-tint) 58%, #cddbf0); }
+html[data-theme="light"] .pb-close-nav { background: var(--pb-soft); color: var(--pb-text); border-color: var(--pb-line); }
 html[data-theme="light"] .pb-copy:hover { background: #e2ecff; }
 html[data-theme="light"] .pb-choices button[aria-pressed="true"] { background: var(--accent); color: white; border-color: var(--accent); }
 html[data-theme="light"] .pb-steps li::before { background: var(--pb-soft); color: var(--accent); border-color: var(--pb-line); }
 html[data-theme="light"] .pb-cloud-flow span { background: var(--pb-soft); border-color: var(--pb-line); color: var(--pb-text); }
-html[data-theme="light"] .pb-calculator-fields { background: var(--pb-soft); }
-html[data-theme="light"] .pb-calculator-output { background: linear-gradient(135deg, #edf7ff, #f4efff); }
+html[data-theme="light"] .pb-calculator-fields { background: linear-gradient(135deg, #eff5ff, #dceaff); }
+html[data-theme="light"] .pb-calculator-output { background: linear-gradient(135deg, #d4f5ed, #e8f9f5 70%, #e3efff); }
 html[data-theme="light"] .pb-calculator-output .calc-line { border-color: var(--pb-line); }
 html[data-theme="light"] .pb-progress progress::-webkit-progress-bar { background: #d8e4f4; }
 html[data-theme="light"] .pb-progress progress::-moz-progress-bar { background: var(--accent); }
@@ -141,7 +174,7 @@ html[data-theme="light"] .ch-field-note { border-left-color: var(--pb-teal); }
    wash so that its palest lavender area also clears 4.5:1. */
 html[data-theme="light"] .b2b-page .compact-copy :is(.eyebrow, .text-btn),
 html[data-theme="light"] :is(.ch-field-note > span, .ch-field-note a) { color: #006b7e; }
-html[data-theme="light"] .playbook-main .pb-highlight > .eyebrow { color: color-mix(in srgb, var(--card-accent) 88%, #102347); }
+html[data-theme="light"] .playbook-main .pb-highlight > .eyebrow { color: var(--card-ink); }
 html[data-theme="light"] .ch-graphic-preview { border-color: var(--pb-line); }
 html[data-theme="light"] :is(.ch-lightbox-toolbar, .ch-lightbox-bottom) { background: var(--pb-soft); border-color: var(--pb-line); }
 html[data-theme="light"] .ch-lightbox-bottom span { color: var(--pb-muted); }
@@ -151,10 +184,12 @@ html[data-theme="light"] .ch-lightbox :focus-visible { outline-color: var(--pb-b
 
 /* LinkedIn's distinct search, personalization, and conversation tools. */
 html[data-theme="light"] .prospecting-page .prospect-nav { background: #e8f0ff; color: var(--pb-blue); border-color: #b3c8ef; }
-html[data-theme="light"] :is(.audience-choices, .search-context, .daily-checks) { background: var(--pb-soft); }
+html[data-theme="light"] .audience-choices { background: linear-gradient(110deg, #e4edff, #e9f6ff); }
+html[data-theme="light"] .search-context { background: linear-gradient(145deg, #dceaff, #e8f7fc); }
+html[data-theme="light"] .daily-checks { background: linear-gradient(145deg, #fff2d2, #fff9eb); }
 html[data-theme="light"] :is(.audience-choices button, .search-context, .boolean-guide, .profile-strip, .message-card-foot, .business-starters, .group-searches, .daily-checks, .daily-checks label) { border-color: var(--pb-line); }
 html[data-theme="light"] .audience-choices button { color: var(--pb-text); }
-html[data-theme="light"] .audience-choices button[aria-pressed="true"] { background: #e2ecff; border-bottom-color: var(--pb-blue); }
+html[data-theme="light"] .audience-choices button[aria-pressed="true"] { background: #cddfff; border-bottom-color: var(--pb-blue); box-shadow: inset 0 -2px 0 var(--pb-blue); }
 html[data-theme="light"] .audience-choices button:hover { background-color: #e8f0ff; }
 html[data-theme="light"] :is(.audience-choices button > span, .audience-choices small, .prospect-field > span, .query-card > span, .prospecting-main .fine-print, .filter-steps li span, .profile-strip li, .step-moment, .message-card-foot, .session-progress, .daily-plan-copy .session-note, .section-intro > p) { color: var(--pb-muted); }
 html[data-theme="light"] :is(.audience-choices button[aria-pressed="true"] > span, .query-card code, .source-link, .boolean-example code, .draft-badge, .opportunity-overview, .group-searches .control-label) { color: var(--pb-blue); }
@@ -171,7 +206,7 @@ html[data-theme="light"] :is(.context-orb, .step-circle) { background: #e5f6ff; 
 html[data-theme="light"] :is(.filter-steps li::before, .group-playbook li > span) { background: white; color: var(--pb-blue); border-color: #9bb4d6; }
 html[data-theme="light"] .context-tip { background: #fff5df; color: #775100; border-color: var(--pb-gold); }
 html[data-theme="light"] .step-caption::before { background: linear-gradient(#8dbdc9, #cddbf0); }
-html[data-theme="light"] .prospecting-main .message-card-top { background: var(--pb-soft); border-color: var(--pb-line); }
+html[data-theme="light"] .prospecting-main .message-card-top { background: color-mix(in srgb, var(--card-tint) 29%, white); border-color: color-mix(in srgb, var(--card-tint) 55%, #cddbf0); }
 html[data-theme="light"] .message-card-top > span { color: var(--pb-muted); }
 html[data-theme="light"] .prospecting-main .message-card-gold .message-card-top { background: #fff5df; border-color: #e5cf9f; }
 html[data-theme="light"] .message-card-gold .message-card-top > span { color: var(--pb-gold); }
@@ -185,6 +220,14 @@ html[data-theme="light"] .daily-plan h2 em { color: var(--pb-gold); }
 html[data-theme="light"] .daily-checks input { accent-color: var(--pb-teal); }
 html[data-theme="light"] .daily-checks input:checked + span b { color: var(--pb-teal); }
 html[data-theme="light"] :is(.daily-checks em, .daily-checks > a, .resource-grid h3 b, .resource-footer a) { color: var(--pb-gold); }
+
+/* Standalone work areas have a purposeful hue even outside a repeated grid. */
+html[data-theme="light"] :is(.playbook-main, .prospecting-main) :is(.pb-personalize, .personalize-panel, .query-card) { --card-accent: #007b91; --card-tint: #2dcfbd; }
+html[data-theme="light"] .playbook-main .pb-script-library { --card-accent: #2258dc; --card-tint: #659dff; }
+html[data-theme="light"] :is(.playbook-main, .prospecting-main) :is(.pb-itinerary, .daily-plan, .message-card-gold) { --card-accent: #936000; --card-tint: #f4be47; }
+html[data-theme="light"] .playbook-main .pb-banner { --card-accent: #7048c6; --card-tint: #ae8bff; }
+html[data-theme="light"] .playbook-main :is(.pb-next, .b2b-source-links) { --card-accent: #007b91; --card-tint: #2dcfbd; }
+html[data-theme="light"] :is(.playbook-main, .prospecting-main) :is(.pb-banner, .pb-next, .pb-personalize, .pb-itinerary) .eyebrow { color: var(--card-ink); }
 
 /* Pop-ups keep light controls and titles around the untouched visual assets. */
 html[data-theme="light"] :is(.pb-dialog, .ch-lightbox, #visual-roadmap-dialog, .prospecting-page dialog) {

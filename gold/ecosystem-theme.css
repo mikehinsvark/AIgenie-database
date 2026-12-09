@@ -40,23 +40,53 @@ html[data-theme="light"] .eco-brands img {
 }
 html[data-theme="light"] .eco-destination {
   --eco-accent: #936000;
-  background: linear-gradient(140deg, #ffffff, #f2f6ff);
-  border-color: var(--eco-light-line);
-  border-top-color: var(--eco-accent);
+  --eco-tone: #e7b348;
+  --eco-card-start: #fff8e9;
+  --eco-card-end: #ffedc7;
+  background: linear-gradient(140deg, var(--eco-card-start), var(--eco-card-end));
+  border-color: color-mix(in srgb, var(--eco-tone) 52%, #ffffff);
+  border-top: 3px solid var(--eco-tone);
   color: var(--eco-light-text);
-  box-shadow: 0 7px 24px #10234708, inset 0 1px #fff;
+  box-shadow: 0 7px 24px color-mix(in srgb, var(--eco-tone) 13%, transparent),
+    inset 0 1px #ffffffb3;
 }
-html[data-theme="light"] .eco-lifestyle { --eco-accent: #00758a; }
-html[data-theme="light"] .eco-renewals { --eco-accent: #1756cd; }
-html[data-theme="light"] .eco-money { --eco-accent: #007b91; }
-html[data-theme="light"] .eco-vantage { --eco-accent: #733abd; }
+html[data-theme="light"] .eco-lifestyle {
+  --eco-accent: #00758a;
+  --eco-tone: #00abc4;
+  --eco-card-start: #edfffc;
+  --eco-card-end: #d0f6ef;
+}
+html[data-theme="light"] .eco-renewals {
+  --eco-accent: #1756cd;
+  --eco-tone: #3f78ff;
+  --eco-card-start: #eef5ff;
+  --eco-card-end: #d4e3ff;
+}
+html[data-theme="light"] .eco-money {
+  --eco-accent: #196e45;
+  --eco-tone: #45bc78;
+  --eco-card-start: #effcf3;
+  --eco-card-end: #cef2d7;
+}
+html[data-theme="light"] .eco-vantage {
+  --eco-accent: #733abd;
+  --eco-tone: #9b65ff;
+  --eco-card-start: #f7f0ff;
+  --eco-card-end: #eaddff;
+}
 html[data-theme="light"] .eco-destination::after {
-  box-shadow: 0 0 12px color-mix(in srgb, var(--eco-accent) 22%, transparent);
+  background: var(--eco-tone);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--eco-tone) 35%, transparent);
 }
-html[data-theme="light"] .eco-destination:hover {
+html[data-theme="light"] .eco-destination:is(:hover, :focus-visible) {
   color: var(--eco-light-text);
-  border-color: var(--eco-accent);
-  box-shadow: 0 12px 32px #253e7814;
+  border-color: var(--eco-tone);
+  box-shadow: 0 12px 32px color-mix(in srgb, var(--eco-tone) 24%, transparent),
+    inset 0 1px #ffffffcc;
+}
+html[data-theme="light"] .eco-destination .eco-card-kicker {
+  color: var(--eco-accent);
+  font-weight: 700;
 }
 html[data-theme="light"] :is(.eco-destination strong, .eco-person strong,
   .eco-link-column, .eco-bottom a) { color: var(--eco-light-text); }
