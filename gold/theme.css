@@ -255,4 +255,113 @@ html[data-theme="light"] :is(.home-roadmap-caption,.home-roadmap-toolbar) { back
   html[data-theme="light"] .sidebar .gmg-glow-host::before { background:radial-gradient(130px circle at var(--glow-x,50%) var(--glow-y,50%),#ffffffb8,transparent 80%); }
 }
 @media (prefers-reduced-motion:reduce) { html[data-theme="light"] .sidebar .nav-item { transition:none; } }
+
+/* Midnight Gold: a luminous command center around an ice-white workspace.
+   The source/social tiles intentionally retain their approved colored fills. */
+html[data-theme="light"] { --midnight:#071325; --sapphire:#112d49; --metallic:#eab94f; --champagne:#ffe7a0; }
+html[data-theme="light"] body {
+  background:radial-gradient(ellipse at 85% 0,#deecfa77,transparent 48%),linear-gradient(135deg,#f8fafc,#edf4fc);
+}
+html[data-theme="light"] .sidebar {
+  color:#eaf3ff; font-family:Inter,"Segoe UI",sans-serif;
+  background:linear-gradient(#38d5f505 1px,transparent 1px),linear-gradient(90deg,#38d5f505 1px,transparent 1px),linear-gradient(160deg,#071325,#112d49);
+  background-size:32px 32px,32px 32px,auto;
+  border-right-color:#2a465e; box-shadow:8px 0 32px #0713251f; scrollbar-color:#365c77 #071325;
+}
+html[data-theme="light"] .sidebar .brand { color:#f8fafc; }
+html[data-theme="light"] .sidebar .brand-genie { color:#ffe7a0; }
+html[data-theme="light"] .sidebar :is(.side-label,.sidebar-foot,.dbr-mark) { color:#a7c1d8 !important; }
+html[data-theme="light"] .sidebar .nav-divider { background:none; height:auto; padding-top:13px; border-top:1px solid #597a954d; }
+html[data-theme="light"] .sidebar .nav-divider::after { content:"LEARNING & BUSINESS GROWTH"; display:block; color:#a7c1d8; font:500 8px/1.5 Inter,"Segoe UI",sans-serif; letter-spacing:.9px; }
+html[data-theme="light"] .sidebar .nav-item { --tile-tone:#5898ff; }
+html[data-theme="light"] .sidebar :is([data-route="home"],[href$="#home"]) { --tile-tone:#eab94f; }
+html[data-theme="light"] .sidebar :is([data-route="finder"],[href$="#finder"],[href*="b2b-basics"]) { --tile-tone:#37e5bb; }
+html[data-theme="light"] .sidebar :is([data-route="import"],[href$="#import"],[href*="business-cloud"]) { --tile-tone:#38d5f5; }
+html[data-theme="light"] .sidebar :is([data-route="reconnect"],[href$="#reconnect"],[href*="referrals"]) { --tile-tone:#ef70af; }
+html[data-theme="light"] .sidebar :is([data-route="learn"],[href$="#learn"],[href*="partners"]) { --tile-tone:#ad86ff; }
+html[data-theme="light"] .sidebar :is([data-route="export"],[href$="#export"]) { --tile-tone:#4bdab0; }
+html[data-theme="light"] .sidebar .resource-link[href*="chambers"] { --tile-tone:#eab94f; }
+html[data-theme="light"] .sidebar .resource-link[href*="walk-and-talk"] { --tile-tone:#ffac7b; }
+html[data-theme="light"] .sidebar .resource-link[href*="b2b-basics"] { --tile-tone:#37e5bb; }
+html[data-theme="light"] .sidebar .resource-link[href*="partners"] { --tile-tone:#ad86ff; }
+html[data-theme="light"] .sidebar .resource-link[href*="referrals"] { --tile-tone:#ef70af; }
+html[data-theme="light"] .sidebar .resource-link[href*="business-cloud"] { --tile-tone:#38d5f5; }
+html[data-theme="light"] .sidebar .nav-item {
+  color:#eaf3ff !important; font-family:Inter,"Segoe UI",sans-serif; font-weight:500;
+  background:linear-gradient(110deg,color-mix(in srgb,var(--tile-tone) 11%,#071325),color-mix(in srgb,var(--tile-tone) 7%,#112d49));
+  border:1px solid color-mix(in srgb,var(--tile-tone) 40%,#18334c); border-left:3px solid var(--tile-tone);
+  box-shadow:inset 0 1px #ffffff05,0 3px 10px #0000000d;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+html[data-theme="light"] .sidebar .nav-item:hover {
+  color:#fff !important; background:linear-gradient(110deg,color-mix(in srgb,var(--tile-tone) 19%,#071325),color-mix(in srgb,var(--tile-tone) 12%,#112d49));
+  border-color:var(--tile-tone); box-shadow:0 0 18px color-mix(in srgb,var(--tile-tone) 18%,transparent),inset 0 1px #ffffff12;
+}
+html[data-theme="light"] .sidebar .nav-item.active {
+  color:#302307 !important; font-weight:700;
+  background:linear-gradient(115deg,#ffe7a0 0%,#f4ce70 36%,#eab94f 70%,#cf962c);
+  border-color:#ffe7a0; border-left-color:#ffe7a0;
+  box-shadow:inset 0 1px #ffffff99,inset 0 -1px #9c681b55,0 0 22px #eab94f2e;
+}
+html[data-theme="light"] .sidebar .nav-item .count { background:#ffffff12; color:#d5e8fc; }
+html[data-theme="light"] .sidebar .nav-item.active .count { background:#7350001c; color:#503300; }
+html[data-theme="light"] .sidebar .nav-item > svg {
+  color:var(--tile-tone); padding:5px; box-sizing:content-box; border-radius:8px;
+  background:color-mix(in srgb,var(--tile-tone) 14%,transparent);
+  box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--tile-tone) 22%,transparent),0 0 10px color-mix(in srgb,var(--tile-tone) 10%,transparent);
+  filter:drop-shadow(0 0 4px color-mix(in srgb,var(--tile-tone) 28%,transparent));
+}
+html[data-theme="light"] .sidebar .resource-symbol {
+  color:var(--tile-tone); background:color-mix(in srgb,var(--tile-tone) 15%,#071325);
+  border-color:color-mix(in srgb,var(--tile-tone) 45%,#112d49);
+  box-shadow:inset 0 0 8px color-mix(in srgb,var(--tile-tone) 10%,transparent),0 0 12px color-mix(in srgb,var(--tile-tone) 14%,transparent);
+}
+html[data-theme="light"] .sidebar .resource-symbol :is(svg,.in-mark) { color:var(--tile-tone); filter:drop-shadow(0 0 4px color-mix(in srgb,var(--tile-tone) 25%,transparent)); }
+html[data-theme="light"] .sidebar .nav-item.active :is(svg,.in-mark,.resource-symbol) { color:#513600; filter:none; }
+html[data-theme="light"] .sidebar .nav-item.active > svg,
+html[data-theme="light"] .sidebar .nav-item.active .resource-symbol { background:#8559001f; border-color:#8e621e55; box-shadow:inset 0 1px #ffffff44; }
+html[data-theme="light"] .sidebar .side-guide {
+  --tile-tone:#eab94f; background:linear-gradient(135deg,#eab94f16,#112d49); border-color:#c6983c88;
+  box-shadow:inset 0 1px #ffe7a022,0 8px 24px #00000014; color:#e4eff9;
+}
+html[data-theme="light"] .sidebar .side-guide :is(h3,.text-btn,.tiny-star) { color:#ffe7a0; }
+html[data-theme="light"] .sidebar .side-guide p { color:#afc7dc; }
+html[data-theme="light"] .sidebar .pb-close-nav { background:#112d49; color:#ffe7a0; border-color:#42617d; }
+html[data-theme="light"] .sidebar :is(a,button):focus-visible { outline:3px solid #38d5f5; outline-offset:2px; }
+
+html[data-theme="light"] .hero {
+  color:#f8fafc; background:radial-gradient(ellipse at 100% 100%,#08738666,transparent 60%),linear-gradient(125deg,#071325,#112d49);
+  border-color:#38617d; box-shadow:0 22px 55px #07132526,inset 0 1px #38d5f526;
+}
+html[data-theme="light"] .hero h1 { color:#f8fafc; }
+html[data-theme="light"] :is(.hero h1 em,.hero .eyebrow,.gold-network .network-caption) { color:#ffe7a0; text-shadow:0 0 30px #eab94f22; }
+html[data-theme="light"] .hero p { color:#c0d4e7; }
+html[data-theme="light"] .hero .hero-note { color:#afc7dc; }
+html[data-theme="light"] .hero::before { opacity:.24; }
+html[data-theme="light"] .hero::after { opacity:.55; }
+html[data-theme="light"] .gold-network .floating-tag { background:#112d49e8; color:#f8fafc; border-color:#38d5f55e; box-shadow:0 7px 24px #0000002a; }
+html[data-theme="light"] .gold-network .floating-tag i { background:#37e5bb1f; color:#37e5bb; }
+html[data-theme="light"] .hero .motion-toggle { background:#071325a8; color:#bdd4e8; border-color:#4c6c83; }
+html[data-theme="light"] .hero .btn-video { background:linear-gradient(115deg,#0d425a,#07556a); color:#f8fafc; border-color:#38d5f5; box-shadow:0 0 20px #38d5f51c; }
+html[data-theme="light"] .hero .btn-primary { background:linear-gradient(115deg,#ffe7a0,#eab94f 75%,#cf962c); border-color:#ffe7a0; box-shadow:inset 0 1px #fff8,0 0 24px #eab94f24; }
+
+/* Glass-like workspace surfaces; strong edges carry the jewel color. */
+html[data-theme="light"] :is(.panel,.export-card,.person-row,.recall-card,.dup-card,.learning-intro,.explainer-feature) {
+  background:linear-gradient(135deg,#ffffffed,color-mix(in srgb,var(--tile-tone) 8%,#f8fafc));
+  border-color:color-mix(in srgb,var(--tile-tone) 42%,#d3e0ef); border-top-color:var(--tile-tone);
+  box-shadow:inset 0 2px var(--tile-tone),0 12px 30px #112d490c; backdrop-filter:blur(12px);
+}
+html[data-theme="light"] .stat { background:linear-gradient(135deg,#ffffffd9,var(--tile-fill)); }
+html[data-theme="light"] .next-action { background:linear-gradient(135deg,#fff9e8,#fff3d2); }
+/* The learning cards share the source tiles' colorful personality. */
+html[data-theme="light"] .panel.lesson--visual { background:linear-gradient(135deg,var(--tile-soft),var(--tile-fill)); }
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  html[data-theme="light"] .sidebar .nav-item:hover { transform:translateX(3px); }
+  html[data-theme="light"] .sidebar .gmg-glow-host::before {
+    background:radial-gradient(160px circle at var(--glow-x,50%) var(--glow-y,50%),color-mix(in srgb,var(--tile-tone) 18%,transparent),transparent 80%);
+    box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--tile-tone) 40%,transparent),0 0 24px color-mix(in srgb,var(--tile-tone) 22%,transparent);
+  }
+  html[data-theme="light"] .sidebar .nav-item.active.gmg-glow-host::before { background:radial-gradient(140px circle at var(--glow-x,50%) var(--glow-y,50%),#ffffff66,transparent 80%); }
+}
+@media (prefers-reduced-motion:reduce) { html[data-theme="light"] .sidebar .nav-item { transition:none; transform:none; } }
 @media (prefers-reduced-motion: reduce) { .theme-toggle__icon svg,html.theme-changing * { transition: none !important; } }
